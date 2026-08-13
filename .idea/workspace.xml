@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7006d5f5-d1cf-49c9-a9a6-32a95fe32669" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/PlaywriteProj.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NewPlaywriteCode.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/confest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="8" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0001591165500356" />
+      <entry key="S2" value="1.172688106257056" />
+      <entry key="S5" value="2.1976858484046327" />
+      <entry key="S10" value="3.6944654135466086" />
+      <entry key="S30" value="6.825744730410467" />
+      <entry key="S60" value="10.258788833340502" />
+      <entry key="M2" value="14.570023550506685" />
+      <entry key="M5" value="20.349973241756764" />
+      <entry key="M10" value="24.33798573954713" />
+      <entry key="M15" value="26.47310935405892" />
+      <entry key="M30" value="32.35513321141362" />
+      <entry key="H1" value="50.11841073503837" />
+      <entry key="H2" value="82.00597761863271" />
+      <entry key="H4" value="117.37856922692129" />
+      <entry key="D1" value="171.49707154772153" />
+      <entry key="W1" value="184.65793349133548" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.4865745825987791E-167" />
+      <entry key="MS500" value="4.309603751552155E-34" />
+      <entry key="S2" value="4.5562687738197395E-9" />
+      <entry key="S5" value="4.6072707435256964E-4" />
+      <entry key="S10" value="0.02146455390527764" />
+      <entry key="S30" value="0.27791201249698677" />
+      <entry key="S60" value="0.527364808348123" />
+      <entry key="M2" value="0.745484585586356" />
+      <entry key="M5" value="1.1925245558569404" />
+      <entry key="M10" value="1.728603221612423" />
+      <entry key="M15" value="2.0359227164273297" />
+      <entry key="M30" value="2.4695004152781737" />
+      <entry key="H1" value="2.853973775026576" />
+      <entry key="H2" value="3.234737197736756" />
+      <entry key="H4" value="3.5451085957051283" />
+      <entry key="D1" value="3.911027653003555" />
+      <entry key="W1" value="3.9869165888997258" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9395227492140118" />
+      <entry key="MS500" value="0.9877530945818581" />
+      <entry key="S2" value="1.1666914342670838" />
+      <entry key="S5" value="2.173292690000284" />
+      <entry key="S10" value="3.67019888437416" />
+      <entry key="S30" value="7.041474485784331" />
+      <entry key="S60" value="10.726255211356674" />
+      <entry key="M2" value="15.26764596428235" />
+      <entry key="M5" value="21.50711121866016" />
+      <entry key="M10" value="26.03924818885139" />
+      <entry key="M15" value="28.486735379421674" />
+      <entry key="M30" value="34.80970120371226" />
+      <entry key="H1" value="52.962326823614745" />
+      <entry key="H2" value="85.23410458325043" />
+      <entry key="H4" value="120.91968322398539" />
+      <entry key="D1" value="175.40729340656932" />
+      <entry key="W1" value="188.64473074986043" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3HrM26mVSuqlAZKQBDol1LvbX2d" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests for NewPlaywriteCode.test_intialCheck.executor": "Run",
+    "Python.NewPlaywriteCode.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Python tests for NewPlaywriteCode.test_intialCheck" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="PlaywriteProj" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;NewPlaywriteCode.test_intialCheck&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python tests.Python tests for NewPlaywriteCode.test_intialCheck" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-6fa658e1df1a-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.8665.369" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7006d5f5-d1cf-49c9-a9a6-32a95fe32669" name="Changes" comment="" />
+      <created>1786621523935</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1786621523935</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/main.py</url>
+          <line>8</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
